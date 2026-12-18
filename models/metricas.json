@@ -1,0 +1,207 @@
+{
+  "comparativa": [
+    {
+      "Modelo": "Regresión Logística",
+      "Accuracy": 0.8776,
+      "F1-macro": 0.7425,
+      "F1-ponderado": 0.8854,
+      "Recall negativo": 0.8325,
+      "Recall neutro": 0.5554,
+      "Recall positivo": 0.9223,
+      "Precisión negativo": 0.8111,
+      "ROC-AUC (OvR)": 0.9456,
+      "Entrenamiento (s)": 12.1278,
+      "Latencia (ms/reseña)": 0.0006
+    },
+    {
+      "Modelo": "LightGBM",
+      "Accuracy": 0.8853,
+      "F1-macro": 0.7428,
+      "F1-ponderado": 0.8888,
+      "Recall negativo": 0.8386,
+      "Recall neutro": 0.4895,
+      "Recall positivo": 0.9379,
+      "Precisión negativo": 0.8178,
+      "ROC-AUC (OvR)": 0.9458,
+      "Entrenamiento (s)": 656.3537,
+      "Latencia (ms/reseña)": 0.1283
+    },
+    {
+      "Modelo": "BiGRU (red neuronal)",
+      "Accuracy": 0.8769,
+      "F1-macro": 0.7519,
+      "F1-ponderado": 0.8888,
+      "Recall negativo": 0.7934,
+      "Recall neutro": 0.6608,
+      "Recall positivo": 0.9208,
+      "Precisión negativo": 0.8604,
+      "ROC-AUC (OvR)": 0.9551,
+      "Entrenamiento (s)": 2510.9037,
+      "Latencia (ms/reseña)": 0.6478
+    }
+  ],
+  "por_categoria": [
+    {
+      "Categoría": "All_Beauty",
+      "BiGRU (red neuronal)": 0.7574,
+      "LightGBM": 0.7512,
+      "Regresión Logística": 0.7516
+    },
+    {
+      "Categoría": "Digital_Music",
+      "BiGRU (red neuronal)": 0.6816,
+      "LightGBM": 0.6624,
+      "Regresión Logística": 0.697
+    },
+    {
+      "Categoría": "Health_and_Personal_Care",
+      "BiGRU (red neuronal)": 0.7505,
+      "LightGBM": 0.7384,
+      "Regresión Logística": 0.7325
+    }
+  ],
+  "matrices": {
+    "Regresión Logística": [
+      [
+        6344,
+        997,
+        279
+      ],
+      [
+        778,
+        1670,
+        559
+      ],
+      [
+        699,
+        1581,
+        27071
+      ]
+    ],
+    "LightGBM": [
+      [
+        6390,
+        844,
+        386
+      ],
+      [
+        806,
+        1472,
+        729
+      ],
+      [
+        618,
+        1204,
+        27529
+      ]
+    ],
+    "BiGRU (red neuronal)": [
+      [
+        6046,
+        1321,
+        253
+      ],
+      [
+        562,
+        1987,
+        458
+      ],
+      [
+        419,
+        1907,
+        27025
+      ]
+    ]
+  },
+  "resumen": {
+    "n_resenas_total": 1326083,
+    "n_productos": 243420,
+    "n_modelado": 199889,
+    "split": {
+      "train": 139922,
+      "val": 19989,
+      "test": 39978
+    },
+    "distribucion": {
+      "positivo": 0.7342,
+      "negativo": 0.1906,
+      "neutro": 0.0752
+    },
+    "por_categoria": [
+      {
+        "categoria": "All_Beauty",
+        "resenas": 701528,
+        "productos": 112565,
+        "usuarios": 631986,
+        "rating_medio": 3.96
+      },
+      {
+        "categoria": "Digital_Music",
+        "resenas": 130434,
+        "productos": 70511,
+        "usuarios": 100952,
+        "rating_medio": 4.533
+      },
+      {
+        "categoria": "Health_and_Personal_Care",
+        "resenas": 494121,
+        "productos": 60274,
+        "usuarios": 461656,
+        "rating_medio": 3.997
+      }
+    ],
+    "best_C": 2,
+    "best_iter_lgbm": 885,
+    "historial_bigru": [
+      {
+        "epoca": 1,
+        "loss_train": 0.6559,
+        "f1_val": 0.6988,
+        "acc_val": 0.8181
+      },
+      {
+        "epoca": 2,
+        "loss_train": 0.5258,
+        "f1_val": 0.72,
+        "acc_val": 0.8429
+      },
+      {
+        "epoca": 3,
+        "loss_train": 0.4832,
+        "f1_val": 0.7361,
+        "acc_val": 0.8615
+      },
+      {
+        "epoca": 4,
+        "loss_train": 0.4529,
+        "f1_val": 0.7422,
+        "acc_val": 0.8665
+      },
+      {
+        "epoca": 5,
+        "loss_train": 0.4266,
+        "f1_val": 0.7365,
+        "acc_val": 0.857
+      },
+      {
+        "epoca": 6,
+        "loss_train": 0.383,
+        "f1_val": 0.7438,
+        "acc_val": 0.8662
+      },
+      {
+        "epoca": 7,
+        "loss_train": 0.3664,
+        "f1_val": 0.7514,
+        "acc_val": 0.8769
+      },
+      {
+        "epoca": 8,
+        "loss_train": 0.3519,
+        "f1_val": 0.7496,
+        "acc_val": 0.8741
+      }
+    ]
+  },
+  "mejor_modelo": "BiGRU (red neuronal)"
+}
